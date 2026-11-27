@@ -1,5 +1,19 @@
 [
   {
+    "title": "Integrating established and emerging tools to assess wildlife condition from the ground, up.",
+    "title_cn": "整合现有与新兴工具，自下而上评估野生动物状况。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队通过论文报道的方法，在野生动物身体状况评估相关研究对象的基础上，分析了传统方法与包括无人航空系统在内的新兴遥感手段的优势与挑战，强调了生理学验证对可靠推断的重要性，获得了相关研究进展，为野生动物保护科学中身体状况评估的相关研究提供了参考价值。",
+    "journal": "Science",
+    "date": "2026-11-26",
+    "authors": "Shero MR, Johnston DW, Kirkham AL et al.",
+    "abstract": "Metabolic energy links individual physiology to population-level dynamics, making wildlife body condition a cornerstone of conservation science. Emerging technologies, including unoccupied aircraft systems, make remote assessment of animal condition possible at unprecedented scales, and physiologically grounded validation is essential for strong inference. Here we examine the strengths and challenges of traditional and remote methods, using a comparative perspective that emphasizes both lipid an",
+    "doi": "10.1126/science.aed3374",
+    "url": "https://doi.org/10.1126/science.aed3374",
+    "pmid": "43097625",
+    "category": "zoology"
+  },
+  {
     "title": "A divergent bat orthopneumovirus with zoonotic potential constrained by RSV adaptive immunity and broad-spectrum treatment.",
     "title_cn": "一种具有人畜共患潜力的 divergent 蝙蝠正肺病毒，受RSV适应性免疫和广谱治疗的限制。",
     "title_cn_summary": "",
