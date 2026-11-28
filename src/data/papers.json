@@ -1,5 +1,19 @@
 [
   {
+    "title": "Whole-animal functional integration shaped the evolution of mammalian stance and gait.",
+    "title_cn": "全身功能整合塑造了哺乳动物姿态与步态的演化。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队通过整合古生物学与现生生物学数据集及计算生物力学方法，在合弓纲动物运动转变的研究基础上，报道了跨越逾一亿年的姿态与步态演化分析，获得了全身功能整合塑造哺乳动物姿态与步态演化的相关研究进展，为理解哺乳动物运动演化提供了相关研究价值。",
+    "journal": "Sci Adv",
+    "date": "2026-11-27",
+    "authors": "Bishop PJ, Blob RW, Pierce SE",
+    "abstract": "Mammalian locomotor evolution is a classic example of a major transition, characterized by a shift from sprawling to erect limb posture and extensive reorganization of synapsid postcranial anatomy. Yet, conflicting evidence has obscured how and when it unfolded. Here, we integrate paleontological and neontological datasets with computational biomechanics to illuminate synapsid locomotor transformation across 100+ million years. Using high-fidelity musculoskeletal models and physics-driven dynami",
+    "doi": "10.1126/sciadv.aeg4662",
+    "url": "https://doi.org/10.1126/sciadv.aeg4662",
+    "pmid": "43102949",
+    "category": "zoology"
+  },
+  {
     "title": "Integrating established and emerging tools to assess wildlife condition from the ground, up.",
     "title_cn": "整合现有与新兴工具，自下而上评估野生动物状况。",
     "title_cn_summary": "",
