@@ -1,5 +1,47 @@
 [
   {
+    "title": "Top predator contributes synergies of biodiversity and ecosystem service but depends on efficient governance.",
+    "title_cn": "顶级捕食者促进生物多样性与生态系统服务的协同效应，但依赖于高效治理。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队以虎为研究对象，探讨顶级捕食者保护在生物多样性与生态系统服务方面的协同效应及其对治理条件的依赖，发现顶级捕食者有助于促进生物多样性与生态系统服务的协同，但这一效应取决于高效治理，为相关保护与治理决策提供了参考。",
+    "journal": "Sci Adv",
+    "date": "2026-12-04",
+    "authors": "Shao Y, Ge J, Wang T",
+    "abstract": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger (",
+    "doi": "10.1126/sciadv.aej1024",
+    "url": "https://doi.org/10.1126/sciadv.aej1024",
+    "pmid": "43124166",
+    "category": "ecology"
+  },
+  {
+    "title": "Household confinement of primates as a major driver of potential bidirectional malaria transmission in Gabon: A risk for emergence.",
+    "title_cn": "灵长类动物的家庭圈养是加蓬潜在双向疟疾传播的主要驱动因素：一个新发风险。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队通过论文报道的方法，在加蓬灵长类家庭圈养相关研究对象的基础上，发现家庭圈养灵长类可能是潜在双向疟疾传播的主要驱动因素，获得了相关研究进展，为评估疟疾新发风险提供了相应研究价值。",
+    "journal": "Sci Adv",
+    "date": "2026-12-04",
+    "authors": "Boundenga L, Mbou-Boutambe C, Djawad-Mohamed MH et al.",
+    "abstract": "Understanding",
+    "doi": "10.1126/sciadv.aed1877",
+    "url": "https://doi.org/10.1126/sciadv.aed1877",
+    "pmid": "43124177",
+    "category": "zoology"
+  },
+  {
+    "title": "Anterior cingulate cortex neurons parse speakers in a natural cocktail party.",
+    "title_cn": "前扣带皮层神经元在自然鸡尾酒会中解析说话者。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队通过自由活动狨猴在嘈杂群体环境中自发声音交流时的前扣带皮层单神经元记录，在自然鸡尾酒会场景基础上，发现前扣带皮层神经元选择性编码特定社会性发声，获得了前扣带皮层参与解析说话者的相关研究进展，为理解自然交流中社会性声音加工提供了相关研究价值。",
+    "journal": "Proc Natl Acad Sci U S A",
+    "date": "2026-12-01",
+    "authors": "Lefevre A, Singh VP, Tyree TJ et al.",
+    "abstract": "The cocktail party problem-parsing relevant voices from competing speakers-has traditionally been studied as a sensory challenge for auditory cortex. Yet in natural communication, identifying speakers and coordinating interaction are inherently social processes. Here we recorded single neurons from anterior cingulate cortex (ACC, area 24) in freely moving marmosets engaged in spontaneous vocal exchanges within a noisy colony environment. ACC neurons selectively encoded vocalizations from a socia",
+    "doi": "10.1073/pnas.2601809123",
+    "url": "https://doi.org/10.1073/pnas.2601809123",
+    "pmid": "43077494",
+    "category": "zoology"
+  },
+  {
     "title": "Impact of global change on the distribution of mountain mammals and birds.",
     "title_cn": "全球变化对山地哺乳动物和鸟类分布的影响。",
     "title_cn_summary": "",
