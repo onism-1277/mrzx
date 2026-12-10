@@ -54,7 +54,7 @@ jobs:
         run: npm install
 
       - name: Install rolldown WASI binding
-        run: npm install @rolldown/binding-wasm32-wasi --no-save
+        run: npm install @rolldown/binding-wasm32-wasi --no-save --cpu wasm32 --os wasip1-threads
 
       - name: Build site
         run: npm run build
