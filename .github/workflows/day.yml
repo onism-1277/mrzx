@@ -46,16 +46,16 @@ jobs:
           fi
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: '22'
+          node-version: '22.12.0'
 
       - name: Install Node dependencies
         run: npm install
 
       - name: Install rolldown WASI binding
-        run: npm install @rolldown/binding-wasm32-wasi --no-save --cpu wasm32 --os wasip1-threads
-
+        run: npm install @rolldown/binding-wasm32-wasi --no-save --force
+  
       - name: Build site
         run: npm run build
 
