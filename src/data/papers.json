@@ -1,5 +1,33 @@
 [
   {
+    "title": "Model-based analyses of chimpanzee prey pursuit behavior in 3D virtual environments.",
+    "title_cn": "基于模型的黑猩猩在三维虚拟环境中的猎物追逐行为分析。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队通过基于模型的分析方法，在三维虚拟环境中研究黑猩猩追逐移动猎物的行为，发现单次追逐可能是直接跟随与更复杂策略的动态混合，获得了关于黑猩猩是否预判猎物未来运动并执行拦截路径的相关研究进展，为理解动物追逐移动猎物时的社会认知能力提供了相关研究价值。",
+    "journal": "Proc Natl Acad Sci U S A",
+    "date": "2026-12-29",
+    "authors": "Koopman SE, Rapport Munro E, Schweller K et al.",
+    "abstract": "Understanding how animals pursue mobile prey is important for understanding their social cognitive capacities. A key question concerns the extent to which animals simply follow prey directly or anticipate their future movements and execute intercept paths. Such behavior is difficult to study empirically because even when interception might be advantageous, a single pursuit may be a dynamic and complex mix of direct following and other sophisticated strategies. We address this challenge in two ex",
+    "doi": "10.1073/pnas.2527985123",
+    "url": "https://doi.org/10.1073/pnas.2527985123",
+    "pmid": "43222589",
+    "category": "zoology"
+  },
+  {
+    "title": "Slc38a9-mTORC1 regulates anxiety-like behavior by maintaining neurotransmitter homeostasis and lysosomal integrity in zebrafish.",
+    "title_cn": "Slc38a9-mTORC1通过维持斑马鱼神经递质稳态和溶酶体完整性调控焦虑样行为。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队以斑马鱼为研究对象，通过论文报道的方法探究Slc38a9-mTORC1通路与焦虑样行为的关系，发现该通路通过维持神经递质稳态和溶酶体完整性调控焦虑样行为，获得了相关研究进展，为理解细胞内营养感应与情绪行为的分子联系提供了参考。",
+    "journal": "Proc Natl Acad Sci U S A",
+    "date": "2026-12-29",
+    "authors": "Zhao J, Sun Y, Zhao R et al.",
+    "abstract": "Mental health disorders, particularly anxiety and depressive conditions, have emerged as primary determinants of global health-related quality of life. While metabolic states are increasingly recognized as critical regulators of mental health, the precise molecular pathways linking intracellular nutrient sensors to emotional behavior remain poorly understood. The lysosome functions as a central metabolic hub that integrates amino acid availability with the mechanistic target of rapamycin complex",
+    "doi": "10.1073/pnas.2606586123",
+    "url": "https://doi.org/10.1073/pnas.2606586123",
+    "pmid": "43227053",
+    "category": "behavior"
+  },
+  {
     "title": "Kea parrots and bottlenose dolphins show contextual flexibility in play-associated calls, while chimpanzees show contextual specificity.",
     "title_cn": "啄羊鹦鹉和宽吻海豚在与玩耍相关的叫声中表现出情境灵活性，而黑猩猩则表现出情境特异性。",
     "title_cn_summary": "",
