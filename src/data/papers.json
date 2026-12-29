@@ -1,5 +1,47 @@
 [
   {
+    "title": "Testing Darwin's conundrum and the assembly of urban faunal communities.",
+    "title_cn": "检验达尔文难题与城市动物群落的构建。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队通过论文报道的方法，在城市动物群落构建的研究基础上，探讨了生态位栖息地过滤、竞争排斥和种群随机性等过程对物种组装的相对影响，获得了相关研究进展，为理解城市化如何重塑生物群落及相关研究提供了参考。",
+    "journal": "Proc Natl Acad Sci U S A",
+    "date": "2027-01-05",
+    "authors": "Richardson J, Lees AC, T Miller E et al.",
+    "abstract": "Urbanization reshapes biotic communities. Although shifts in species abundance and composition are well documented, the ecological processes driving this restructuring remain unclear. Niche-based habitat filtering, competitive exclusion, and demographic stochasticity have all been proposed as potential nonmutually exclusive drivers of species assembly; however, their relative influence remains debated. These processes echo Darwin's Naturalization Conundrum: do nonnative species thrive in new env",
+    "doi": "10.1073/pnas.2632806124",
+    "url": "https://doi.org/10.1073/pnas.2632806124",
+    "pmid": "43250181",
+    "category": "zoology"
+  },
+  {
+    "title": "From sporadic nesting to population establishment in sea turtles under global warming.",
+    "title_cn": "在全球变暖背景下，海龟从零星筑巢到种群建立。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队在全球变暖背景下，以赤蠵龟为研究对象，通过论文报道的方法，探讨了海龟从零星筑巢到种群建立的过程，获得了相关研究进展，为理解全球变暖对物种分布的影响提供了相关研究价值。",
+    "journal": "Proc Natl Acad Sci U S A",
+    "date": "2027-01-05",
+    "authors": "Marín-Capuz G, Luna-Ortiz A, Pascual M et al.",
+    "abstract": "Global warming is reshaping species distributions. The loggerhead sea turtle (",
+    "doi": "10.1073/pnas.2623609124",
+    "url": "https://doi.org/10.1073/pnas.2623609124",
+    "pmid": "43250198",
+    "category": "ecology"
+  },
+  {
+    "title": "Landscape-scale lidar reveals forest elephants increase aboveground carbon in Afrotropics.",
+    "title_cn": "景观尺度的激光雷达揭示森林象增加非洲热带地区的Aboveground碳。",
+    "title_cn_summary": "",
+    "ai_summary": "该研究团队利用全球生态系统动力学调查（GEDI）星载激光雷达数据，在非洲热带地区有象与无象保护区的基础上，比较了森林冠层结构，发现森林象可能通过传播大树的种子和取食林下植被来增加地上碳储量，为理解非洲热带与新热带森林结构差异及森林象的生态作用提供了相关研究价值。",
+    "journal": "Proc Natl Acad Sci U S A",
+    "date": "2027-01-12",
+    "authors": "Keany JM, Burns P, Abraham AJ et al.",
+    "abstract": "Forest elephants are hypothesized to increase aboveground carbon in Central Africa by dispersing seeds of large trees and browsing on understory vegetation, which may contribute to the broad structural differences between the Neotropics and Afrotropics. Here, we used data from the Global Ecosystem Dynamics Investigation, the first spaceborne lidar designed for forests, to compare canopy structure in protected areas with and without elephants. After controlling for environmental, edaphic, and hum",
+    "doi": "10.1073/pnas.2625344123",
+    "url": "https://doi.org/10.1073/pnas.2625344123",
+    "pmid": "43250216",
+    "category": "ecology"
+  },
+  {
     "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the",
     "title_cn": "安第斯病毒谱系在巴塔哥尼亚北部的长期局部循环与",
     "title_cn_summary": "",
